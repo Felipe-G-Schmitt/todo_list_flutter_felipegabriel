@@ -36,12 +36,12 @@ Certifique-se de ter o [Flutter SDK](https://flutter.dev/docs/get-started/instal
 
 1. Clone este repositório:
 ```bash
-git clone git@github.com:Felipe-G-Schmitt/dashboard_responsivo.git
+git clone git@github.com:Felipe-G-Schmitt/todo_list_flutter_felipegabriel.git
 ```
 
 2. Acesse a pasta do projeto:
 ```bash
-cd dashboard-responsivo
+cd .\todo_list_flutter_felipegabriel\
 ```
 
 3. Instale as dependências do projeto:
